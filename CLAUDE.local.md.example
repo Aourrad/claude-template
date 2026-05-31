@@ -1,0 +1,15 @@
+# Notes de review personnelles (privées — jamais commitées)
+#
+# Copiez ce fichier en `CLAUDE.local.md` (déjà gitignoré).
+# Chargé à chaque session, comme CLAUDE.md, mais ne quitte jamais votre machine.
+
+## Feedback des PRs
+- <Collez ici les commentaires récurrents de vos reviewers dès que vous les lisez>
+- Ex : Les tests des nouveaux endpoints doivent inclure le cas d'échec d'auth
+- Ex : Préférer les named tuples aux dicts pour les retours à 3+ champs
+
+## Mes propres habitudes à corriger
+- Ex : Arrêter d'utiliser `console.log` ; utiliser le logger du projet
+- Ex : Toujours mettre à jour la spec OpenAPI quand on ajoute des endpoints
+
+<!-- Purgez après quelques semaines : ce qui est devenu automatique peut sortir. -->

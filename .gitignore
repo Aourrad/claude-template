@@ -1,0 +1,20 @@
+# Fichiers personnels et privés — jamais commités
+CLAUDE.local.md
+.claude/settings.local.json
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Logs de session générés par les hooks (gardez le dossier, pas le contenu)
+notes/10-Daily/*.md
+!notes/10-Daily/.gitkeep
+
+# Divers OS / éditeurs
+.DS_Store
+Thumbs.db
+template.md
+.idea/
+
