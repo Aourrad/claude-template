@@ -1,7 +1,7 @@
 # CLAUDE.md
 
 > Garde-fou chargé au début de **chaque** session. Gardez-le **court**.
-> Filtre de Boris pour chaque ligne : « Supprimer cette ligne causerait-elle une
+> Filtre pour chaque ligne : « Supprimer cette ligne causerait-elle une
 > erreur de Claude ? » Si non, coupez. Ce n'est pas une base de connaissance,
 > c'est un garde-fou.
 
