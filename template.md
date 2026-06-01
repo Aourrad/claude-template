@@ -242,7 +242,7 @@ description: Résume les changements non commités et signale les risques. À ut
 
 ## Changements actuels
 
-!`git diff HEAD`
+!git diff HEAD
 
 ## Instructions
 
@@ -613,7 +613,7 @@ Tout ce qui précède augmente l'autonomie de Claude. Cette section est le contr
 
 **Le mode auto supprime les confirmations — comprenez ce que ça implique.** Quand vous combinez `/goal`, le mode auto et `/loop`, Claude exécute des commandes sans vous demander. C'est puissant pour un backlog de tests, dangereux pour tout ce qui touche au réseau, aux secrets, ou au système de fichiers hors du repo. Réservez le mode auto aux objectifs **vérifiables et réversibles** (tests, lint, édition de fichiers versionnés). Ne l'activez jamais sur une tâche qui peut `push`, supprimer, déployer, ou appeler une API de production.
 
-**Le shell inline (`!`) exécute réellement.** Une ligne `!`commande`` dans un `SKILL.md` ou un prompt s'exécute à l'invocation avec vos droits. N'installez pas de skills tiers sans lire leur `SKILL.md` ligne par ligne — un skill est du code exécutable déguisé en markdown.
+**Le shell inline (`!`) exécute réellement.** Une ligne `!commande` dans un `SKILL.md` ou un prompt s'exécute à l'invocation avec vos droits. N'installez pas de skills tiers sans lire leur `SKILL.md` ligne par ligne — un skill est du code exécutable déguisé en markdown.
 
 **Scopez les outils, surtout pour les agents de review.** Un sous-agent de review doit être en lecture seule (`tools: Read, Grep, Glob`). Un reviewer qui peut éditer commence à corriger en silence ce qu'il devrait signaler. Donnez le minimum d'outils nécessaire à chaque agent.
 
