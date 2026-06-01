@@ -5,7 +5,7 @@
     "CLAUDE_CODE_AUTO_COMPACT_WINDOW": "400000"
   },
   "permissions": {
-    "defaultMode": "ask",
+    "defaultMode": "default",
     "allow": [
       "Read",
       "Grep",
@@ -17,7 +17,11 @@
     "deny": [
       "Bash(git push:*)",
       "Bash(git reset --hard:*)",
-      "Bash(rm -rf:*)"
+      "Bash(rm -rf:*)",
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(./CLAUDE.local.md)",
+      "Read(./.claude/settings.local.json)"
     ]
   },
   "hooks": {
@@ -27,7 +31,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "<commande lint sur un seul fichier, ex: bun run lint:file -- \"$CLAUDE_FILE\">"
+            "command": "echo 'Configurez le hook PostToolUse (lint) dans .claude/settings.json — ex: bun run lint:file -- \"$CLAUDE_FILE\"'"
           }
         ]
       }
@@ -37,7 +41,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "<commande de suite de tests, ex: bun run test>"
+            "command": "echo 'Configurez le hook Stop (suite de tests) dans .claude/settings.json — ex: bun run test'"
           }
         ]
       }

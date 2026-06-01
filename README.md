@@ -2,7 +2,7 @@
 
 Structure réutilisable pour démarrer chaque nouveau projet avec Claude Code
 correctement configuré dès le premier commit. Dérivé du guide
-[`todo.md`](todo.md) (« Au-delà du prompt : Claude Code »).
+[`template.md`](template.md) (« Au-delà du prompt : Claude Code »).
 
 ## Ce qu'il y a dedans
 
@@ -51,7 +51,7 @@ correctement configuré dès le premier commit. Dérivé du guide
 - **CLAUDE.md est une infrastructure qui capitalise.** Chaque erreur de Claude
   est une règle à écrire. Terminez vos prompts par « Mets à jour CLAUDE.md pour
   ne pas répéter ça ».
-- **Gardez CLAUDE.md court.** Filtre de Boris : « supprimer cette ligne
+- **Gardez CLAUDE.md court.** Filtre simple : « supprimer cette ligne
   causerait-elle une erreur ? » Si non, coupez.
 - **Skills > commands.** Mettez le nouveau travail réutilisable dans `skills/`.
 - **Sous-agents de review en lecture seule.** Un reviewer qui peut éditer
@@ -65,4 +65,4 @@ correctement configuré dès le premier commit. Dérivé du guide
 - Les credentials MCP passent par des variables d'environnement.
 - Lisez tout `SKILL.md` tiers ligne par ligne : un skill est du code exécutable.
 
-Voir [todo.md](todo.md) pour le guide complet.
+Voir [template.md](template.md) pour le guide complet.
